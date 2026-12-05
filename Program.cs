@@ -103,7 +103,10 @@
         // Console.WriteLine("2025-Day11-1 " + AOC2025.Day11.Part1());
         // Console.WriteLine("2025-Day11-2 " + AOC2025.Day11.Part2());
 
-        Console.WriteLine("2026-Day01-1 " + AOC2026.Day01.Part1());
-        Console.WriteLine("2026-Day01-2 " + AOC2026.Day01.Part2());
+        // Console.WriteLine("2026-Day01-1 " + AOC2026.Day01.Part1());
+        // Console.WriteLine("2026-Day01-2 " + AOC2026.Day01.Part2());
+
+        Console.WriteLine("2026-Day02-1 " + AOC2026.Day02.Part1());
+        Console.WriteLine("2026-Day02-2 " + AOC2026.Day02.Part2());
     }
 }
