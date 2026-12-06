@@ -1,4 +1,4 @@
-namespace AOC2025;
+namespace AOC2026;
 
 public class DayXX
 {
@@ -14,7 +14,7 @@ public class DayXX
 
     private static string[] GetInput()
     {
-        var input = File.ReadAllLines("/Users/sanderbroos/Documents/Source/AdventOfCode/2025/Day07/input.txt");
+        var input = File.ReadAllLines("/Users/sanderbroos/Documents/Source/AdventOfCode/2026/Day07/input");
 
         return input;
     }
